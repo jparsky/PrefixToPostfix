@@ -1,0 +1,9 @@
+*AB
+-+ABC
+$A+BC
+/+ABC
+*$A+BC-DE
+^AB
++A
+/ABCD
++ A * B C

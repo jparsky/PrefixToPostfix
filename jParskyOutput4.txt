@@ -1,0 +1,44 @@
+Line 1
+Prefix: A
+Postfix: A
+
+Line 2
+Prefix: +++++++++++++++++++++++++ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Postfix: AB+C+D+E+F+G+H+I+J+K+L+M+N+O+P+Q+R+S+T+U+V+W+X+Y+Z+
+
+Line 3
+Prefix: *AB
+Postfix: AB*
+
+Line 4
+Prefix: /*+ABC-DE
+Postfix: AB+C*DE-/
+
+Line 5
+Prefix: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Error: Too many operands on line 5
+
+Line 6
+Prefix: +++++++++++++++++++++++++
+Error: Invalid expression on line 6
+
+Line 7
+Prefix: /A+BC+C*BA
+Error: Too many operands on line 7
+
+Line 8
+Prefix: 
+Error: No expression found on line 8
+
+Line 9
+Prefix: 		
+Error: No expression found on line 9
+
+Line 10
+Prefix: +ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Error: Too many operands on line 10
+
+Line 11
+Prefix: 
+Error: No expression found on line 11
+

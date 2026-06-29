@@ -1,0 +1,44 @@
+Line 1
+Prefix: *$A+BC-DE
+Postfix: ABC+$DE-*
+
+Line 2
+Prefix: /+AB-CD
+Postfix: AB+CD-/
+
+Line 3
+Prefix: -/*ABC+DE
+Postfix: AB*C/DE+-
+
+Line 4
+Prefix: $-AB/+CDE
+Postfix: AB-CD+E/$
+
+Line 5
+Prefix: +*AB/$CDE
+Postfix: AB*CD$E/+
+
+Line 6
+Prefix: 	+AB	
+Postfix: AB+
+
+Line 7
+Prefix: +ABC
+Error: Too many operands on line 7
+
+Line 8
+Prefix: +A
+Error: Invalid expression on line 8
+
+Line 9
+Prefix: $A^B
+Error: Invalid character '^' on line 9
+
+Line 10
+Prefix: +AB?
+Error: Invalid character '?' on line 10
+
+Line 11
+Prefix: 
+Error: No expression found on line 11
+

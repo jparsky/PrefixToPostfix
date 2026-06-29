@@ -1,0 +1,36 @@
+Line 1
+Prefix: AB+
+Error: Invalid expression on line 1
+
+Line 2
+Prefix: +AB
+Postfix: AB+
+
+Line 3
+Prefix: +A
+Error: Invalid expression on line 3
+
+Line 4
+Prefix: A+B
+Error: Invalid expression on line 4
+
+Line 5
+Prefix: (+AB)
+Error: Invalid character ')' on line 5
+
+Line 6
+Prefix: + A B
+Postfix: AB+
+
+Line 7
+Prefix: +AB?
+Error: Invalid character '?' on line 7
+
+Line 8
+Prefix: +1B
+Error: Invalid character '1' on line 8
+
+Line 9
+Prefix: ^AB
+Error: Invalid character '^' on line 9
+

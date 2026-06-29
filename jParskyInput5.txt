@@ -1,0 +1,9 @@
+AB+
++AB
++A
+A+B
+(+AB)
++ A B
++AB?
++1B
+^AB

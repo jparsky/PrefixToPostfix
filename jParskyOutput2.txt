@@ -1,0 +1,40 @@
+Line 1
+Prefix: +MN
+Postfix: MN+
+
+Line 2
+Prefix: /*+ABC-DE
+Postfix: AB+C*DE-/
+
+Line 3
+Prefix: $+AB-CD
+Postfix: AB+CD-$
+
+Line 4
+Prefix: -/*ABC+DE
+Postfix: AB*C/DE+-
+
+Line 5
+Prefix: A
+Postfix: A
+
+Line 6
+Prefix: +AB
+Postfix: AB+
+
+Line 7
+Prefix: +1B
+Error: Invalid character '1' on line 7
+
+Line 8
+Prefix: *+AB/CD
+Postfix: AB+CD/*
+
+Line 9
+Prefix: ABC
+Error: Too many operands on line 9
+
+Line 10
+Prefix: *$
+Error: Invalid expression on line 10
+

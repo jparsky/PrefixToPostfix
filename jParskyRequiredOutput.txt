@@ -1,0 +1,44 @@
+Line 1
+Prefix: -+ABC
+Postfix: AB+C-
+
+Line 2
+Prefix: -A+BC
+Postfix: ABC+-
+
+Line 3
+Prefix: $+-ABC+D-EF
+Postfix: AB-C+DEF-+$
+
+Line 4
+Prefix: -*A$B+C-DE*EF
+Postfix: ABCDE-+$*EF*-
+
+Line 5
+Prefix: **A+BC+C-BA
+Postfix: ABC+*CBA-+*
+
+Line 6
+Prefix: /A+BC +C*BA  
+Error: Too many operands on line 6
+
+Line 7
+Prefix: *-*-ABC+BA  
+Error: Invalid expression on line 7
+
+Line 8
+Prefix: /+/A-BC-BA  
+Error: Invalid expression on line 8
+
+Line 9
+Prefix: *$A+BC+C-BA 
+Postfix: ABC+$CBA-+*
+
+Line 10
+Prefix: //A+B0-C+BA
+Error: Invalid character '0' on line 10
+
+Line 11
+Prefix: *$A^BC+C-BA					
+Error: Invalid character '^' on line 11
+

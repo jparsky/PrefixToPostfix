@@ -1,0 +1,11 @@
+*$A+BC-DE
+/+AB-CD
+-/*ABC+DE
+$-AB/+CDE
++*AB/$CDE
+	+AB	
++ABC
++A
+$A^B
++AB?
+
